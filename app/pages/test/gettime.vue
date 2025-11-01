@@ -3,21 +3,22 @@
 let date = new Date
 let year = date.getFullYear()
 let month = date.getMonth() + 1
+let day = date.getDate()
 
-function datePredict () {
-    return `${year}-${month}`
+function dateNow() {
+    return `${year}-${month}-${day}`
 }
-function dateMinus () {
+function dateMinus() {
     let mYear = year
-    let mMonth = month - 1 
-    if ( mMonth == 0){
-        mYear = year - 1 
+    let mMonth = month - 1
+    if (mMonth == 0) {
+        mYear = year - 1
         mMont = 12
     }
     return `${mYear}-${mMonth}`
 }
 </script>
 <template>
-    Predict Date :{{ datePredict() }}
+    Predict Date :{{ dateNow() }}
     Minus Date : {{ dateMinus() }}
 </template>

@@ -1,13 +1,38 @@
 <script setup>
 const config = useRuntimeConfig();
+
 let date = new Date
 let year = date.getFullYear()
 let month = date.getMonth() + 1
-let day = date.getDate()
-const datamog = {"energy" : 14.55}
+
+function dateNow() {
+    return `${year}-${month}`
+}
+function dateMinus() {
+    let mYear = year
+    let mMonth = month - 1
+    if (mMonth == 0) {
+        mYear = year - 1
+        mMont = 12
+    }
+    return `${mYear}-${mMonth}`
+}
+
+// function day(val) {
+//     let mYear = year
+//     let mMonth = month - 1
+//     if (mMonth == 0) {
+//         mYear = year - 1
+//         mMont = 12
+//     }
+//   switch (val) {
+//     case 0 : return `${mYear}-${mMonth}` ;
+//     case 1 : return `${year}-${month}` ;
+//   }
+// }
 
 const { data } = await useFetch(
-    `${config.public.apiUrl}/usage`,
+    `${config.public.apiUrl}/usage?now=${dateNow()}&prev=${dateMinus()}`,
     {
     server: true, // ให้ทำที่ฝั่งเซิร์ฟเวอร์
     lazy: false,  // ดึงทันทีตอนโหลดหน้า
@@ -28,19 +53,6 @@ onMounted(() => {
 
 onUnmounted(() => clearInterval(intervalId))
 
-function dateNow() {
-    return `${year}-${month}-${day}`
-}
-function dateMinus() {
-    let mYear = year
-    let mMonth = month - 1
-    if (mMonth == 0) {
-        mYear = year - 1
-        mMont = 12
-    }
-    return `${mYear}-${mMonth}`
-}
-
 </script>
 
 <template>
@@ -55,7 +67,7 @@ function dateMinus() {
               UNIT
             </div>
             <div class="w-[10rem] h-[3rem] flex justify-center items-center rounded-xl bg-(--theme-planeup) inset-shadow-sm inset-shadow-gray-700/40">
-              {{ data?.energy ?? 'Data Loading ...' }}
+              {{ data?.energy ?? 'Data Loading ...'}}
             </div>
           </div>
           <div>
