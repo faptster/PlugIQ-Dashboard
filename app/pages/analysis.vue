@@ -31,16 +31,16 @@ onMounted(() => {
 
 onUnmounted(() => clearInterval(intervalId))
 
-const analysData = ref({
-        labels: data.value.chart.labels,
-        datasets: [
-            {
-            label: 'Data One',
-            backgroundColor: '#FF9A00',
-            data: data.value.chart.datasets.data
-        }
-        ]
-})
+// const analysData = ref({
+//         labels: data.value.chart.labels,
+//         datasets: [
+//             {
+//             label: 'Data One',
+//             backgroundColor: '#FF9A00',
+//             data: data.value.chart.datasets.data
+//         }
+//         ]
+// })
 </script>
 
 <template>
