@@ -60,7 +60,8 @@ onUnmounted(() => clearInterval(intervalId))
       <div class="text-2xl lg:text-3xl text-(--theme-dark)">
         Electricity Usage
       </div>
-      <div class="flex flex-col lg:flex-row">
+      <div class="flex flex-col lg:flex-row h-[40vh] justify-around">
+        <div></div>
         <span class="m-5 flex">
           <div class="">
             <div class="flex justify-center mb-1 text-(--theme-dark) h-[1.5rem]">
@@ -89,10 +90,11 @@ onUnmounted(() => clearInterval(intervalId))
           <div>
             <div class="h-[1.5rem] mb-1"></div>
             <div class="w-[3rem] h-[3rem] pl-[0.5rem] flex items-center font-thin text-(--theme-dark)">
-              bath
+              Baht
             </div>
           </div>
         </span>
+        <div></div>
       </div>
       <div></div>
       <div></div>

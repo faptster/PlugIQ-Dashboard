@@ -17,6 +17,7 @@
     --theme-light : #DDA853;
     --theme-mid : #FF9A00;
     --theme-dark : #4F200D;
+    --theme-post : #FFFCF8
 
   }
 

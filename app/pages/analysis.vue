@@ -45,17 +45,18 @@ onUnmounted(() => clearInterval(intervalId))
 
 <template>
     <div class="h-[80vh] w-[90vw] lg:w-[70vw] flex flex-col items-center justify-around">
-        <div class="text-2xl lg:text-3xl text-(--theme-dark)">
+        <div class="text-2xl lg:text-3xl text-(--theme-dark) pt-5 h-[20vh]">
             Energy Insights
         </div>
-        <div class="flex flex-col">
+        <div class="flex flex-col h-[60vh] justify-center">
+            <div class="mt-[1rem] lg:mt-[0rem]"></div>
             <span class="m-5 flex">
                 <div class="">
                     <div class="h-[1.5rem] mb-1"></div>
                     <div class="w-[1.5 rem] lg:w-[3rem] h-[3rem] pl-[0.5rem] text-(--theme-dark)"></div>
                 </div>
                 <div class="">
-                    <div class="flex justify-center mb-1 text-(--theme-dark) h-[1.5rem]">
+                    <div class="flex justify-center mb-1 text-(--theme-dark) h-[1.5rem] text-sm">
                     MIN USAGE
                     </div>
                     <div class="flex flex-col lg:flex-row items-center">
@@ -81,7 +82,7 @@ onUnmounted(() => clearInterval(intervalId))
                     <div class="w-[1.5 rem] lg:w-[3rem] h-[3rem] pl-[0.5rem] text-(--theme-dark)"></div>
                 </div>
                 <div class="">
-                    <div class="flex justify-center mb-1 text-(--theme-dark) h-[1.5rem]">
+                    <div class="flex justify-center mb-1 text-(--theme-dark) h-[1.5rem] text-sm">
                     MAX USAGE
                     </div>
                     <div class="flex flex-col lg:flex-row items-center">
@@ -102,7 +103,7 @@ onUnmounted(() => clearInterval(intervalId))
                 </div>
             </span>
         </div>
-        <div></div>
+        <div class="mt-[5rem]"></div>
         <div></div>
         <div></div>
     </div>
