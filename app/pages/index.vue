@@ -58,7 +58,7 @@ onUnmounted(() => clearInterval(intervalId))
 <template>
     <div class="h-[80vh] w-[90vw] lg:w-[70vw] flex flex-col justify-around items-center">
       <div class="text-2xl lg:text-3xl text-(--theme-dark)">
-        Electric Usage
+        Electricity Usage
       </div>
       <div class="flex flex-col lg:flex-row">
         <span class="m-5 flex">

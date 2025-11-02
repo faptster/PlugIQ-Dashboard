@@ -3,18 +3,16 @@ const isActive = ref(false);
 </script>
 
 <template>
-    <nav class="flex justify-between items-center w-full h-[8vh] bg-(--theme-light) text-2xl text-(--theme-dark) drop-shadow-xl fixed top-0">
+    <nav class="flex items-center w-full h-[8vh] bg-(--theme-light) text-2xl text-(--theme-dark) drop-shadow-xl fixed top-0">
         <div class="ml-[2vw]">
-            <button @click="isActive = !isActive" class="text-2xl">
+            <button @click="isActive = !isActive" class="text-2xl flex">
                 <Icon name="ci:hamburger-lg"/>
             </button>
         </div>
-        <div class="place-content-center">
+        <div class="place-content-center ml-[0.5rem]">
             <button @click="navigateTo(`../`)">
-                Smart Meter
+                PlugIQ
             </button>
-        </div>
-        <div class="mr-[2vw]">
         </div>
     </nav>
     <div class="flex justify-center items-center pt-[8vh] h-[100vh] bg-(--plane)">

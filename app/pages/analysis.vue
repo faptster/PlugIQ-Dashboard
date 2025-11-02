@@ -46,7 +46,7 @@ const analysData = ref({
 <template>
     <div class="h-[80vh] w-[90vw] lg:w-[70vw] flex flex-col items-center justify-around">
         <div class="text-2xl lg:text-3xl text-(--theme-dark)">
-            ANALYSIS
+            Energy Insights
         </div>
         <div class="flex flex-col">
             <span class="m-5 flex">
